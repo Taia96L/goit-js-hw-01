@@ -1,8 +1,8 @@
-function getElementWidth(content, border, padding) {
+function getElementWidth(content, padding, border) {
     const contentWidth = Number.parseFloat(content);
-    const borderWidth = Number.parseFloat(border);
     const paddingWidth = Number.parseFloat(padding);
-return contentWidth + borderWidth * 2 + paddingWidth * 2;
+    const borderWidth = Number.parseFloat(border);
+    return contentWidth +paddingWidth * 2 + borderWidth * 2;
 };
 
 console.log(getElementWidth("50px", "8px", "4px")); // 74
